@@ -1,0 +1,87 @@
+:root {
+  --color-indigo-300: #b8d7ff;
+  --color-indigo-400: #93c5fd;
+  --color-indigo-500: #3376cc;
+  --color-indigo-600: #255fae;
+  --color-slate-900: #10141a;
+  --color-slate-800: #191e26;
+  --color-slate-700: #343d4b;
+  --color-slate-500: #9ba9bb;
+}
+:focus-visible { outline: 2px solid #8cc5ff; outline-offset: 2px }
+button:not(:disabled) { cursor: pointer }
+button:disabled { opacity: .6; cursor: default }
+.workspace { display: grid; grid-template-columns: 218px minmax(0,1fr); min-height:100dvh; background:#10141a; font-size:14px; --line:#303844; --muted:#a4afbe; --accent:#91c5ff }
+.workspace :is(.rounded-xl,.rounded-2xl) { border-radius:8px }
+.workspace :is(.shadow,.shadow-lg,.shadow-xl) { box-shadow:none }
+.workspace h1 { font-size:24px; font-weight:650; letter-spacing:-.025em }
+.workspace main { min-width:0; overflow-wrap:anywhere }
+.rail { position:sticky; top:0; height:100dvh; display:flex; flex-direction:column; padding:22px 14px; border-right:1px solid var(--line); background:#151a21 }
+.brand { padding:0 11px; font-size:19px; font-weight:680; letter-spacing:-.5px }
+.brand span,.account button,.repo-link { color:var(--accent) }
+.rail nav { display:grid; gap:4px; margin-top:32px }
+.rail nav::before { content:'WORKSPACE'; color:var(--muted); font-size:11px; letter-spacing:.1em; padding:0 12px 8px }
+.rail nav a { display:flex; align-items:center; gap:10px; padding:10px; color:#c3cddb; border-radius:6px; font-weight:500 }
+.rail nav a:hover,.tree button:hover,.action:hover { background:#252e39 }
+.rail nav a.current,.tree [aria-pressed=true] { background:#20344d; color:#b5d6ff }
+.account { margin-top:auto; padding:16px 10px 0; border-top:1px solid var(--line); overflow-wrap:anywhere; font-size:13px }
+.account div,.repos p,.subtle { color:var(--muted) }
+.account button { margin-top:10px }
+.desk,.desk > div,.repos * { min-width:0 }
+.repos { padding:32px; max-width:1440px; margin:auto }
+.repos h2,.activity h2 { font-weight:600; font-size:16px }
+.repos h1 { margin:6px 0 }
+.repos p { font-size:13px; line-height:1.7 }
+.actions,.bar,.repo-entry,.status { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+.bar { justify-content:space-between; margin-bottom:16px }
+.action,.repos input { display:inline-flex; align-items:center; justify-content:center; background:#1b222c; color:#edf2fa; font-size:13px; font-weight:500; border:1px solid #3a4554; padding:7px 12px; border-radius:6px; min-height:36px }
+.action.primary { background:#2463b5; border-color:#387bd1; color:white }
+.action.primary:hover { background:#2d70c8 }
+.action.danger,.repos .problem { color:#ffabab }
+.repos input { background:#0d1117; flex:1; font-weight:400 }
+.repos input::placeholder { color:#96a4b6 }
+.repos form { padding:20px 0 26px; margin-bottom:20px; border-bottom:1px solid var(--line) }
+.repos form .actions { margin:8px 0 }
+.repo-entry { border-top:1px solid var(--line); padding:16px 0; gap:16px }
+.repo-entry > div:first-child { flex:1.1 1 180px }
+.repo-entry > div:nth-child(2) { flex:1 1 175px }
+.repo-link:hover,.account button:hover { text-decoration:underline }
+.status { color:#a7daca; font-size:13px }
+.status.wait { color:#afd3ff }
+.status progress { width:52px; height:6px; accent-color:var(--accent) }
+.empty { padding:32px 16px; text-align:center; color:var(--muted) }
+.explorer { display:grid; grid-template-columns:minmax(210px,26%) minmax(0,1fr); margin-top:20px; border:1px solid var(--line); border-radius:8px; background:#0d1117; overflow:hidden }
+.tree { background:#151a21; border-right:1px solid var(--line); padding:10px; height:70dvh; overflow:auto; font-size:13px }
+.tree input { width:100%; margin-bottom:10px }
+.tree details { margin-left:10px }
+.tree summary,.tree button { padding:5px; cursor:pointer; width:100%; text-align:left; border-radius:4px }
+.tree button { padding-left:20px; display:block }
+.tree small { display:block; color:#d2b996 }
+.viewer { display:flex; flex-direction:column; height:70dvh }
+.viewer .bar { margin:0; padding:9px 14px; background:#191e26; border-bottom:1px solid var(--line) }
+.source { overflow:auto; display:flex; padding:14px 0; font:13px/1.7 ui-monospace,Consolas,monospace; tab-size:4 }
+.source pre { font:inherit; flex:none; padding:0 16px; white-space:pre }
+.source pre:first-child { color:#8795a8; text-align:right; user-select:none; border-right:1px solid var(--line) }
+@media(max-width:900px) {
+  .workspace { display:block }
+  .rail { position:relative; height:auto; padding:12px; border:0; border-bottom:1px solid var(--line) }
+  .rail nav { margin-top:10px; grid-template-columns:repeat(4,1fr); font-size:13px }
+  .rail nav::before,.account strong,.account div { display:none }
+  .account { position:absolute; right:18px; top:16px; border:0; padding:0 }
+  .account button { margin:0 }
+  .repos { padding:20px 16px }
+}
+@media(max-width:650px) {
+  .rail nav { grid-template-columns:1fr 1fr }
+  .rail nav a { padding:8px 5px; gap:6px }
+  .explorer { grid-template-columns:100% }
+  .tree { height:auto; max-height:36dvh; border-right:none }
+  .viewer { height:auto; min-height:160px; max-height:65dvh }
+  .repos form .actions input { flex-basis:100% }
+  .repos .action { min-height:40px }
+  .workspace main { padding:16px }
+}
+
+.tree button:disabled { opacity:1; color:#a7b2c2 }
+.tree small { font-size:12px }
+@media(max-width:650px) { .workspace .metrics { grid-template-columns:repeat(2,minmax(0,1fr)) } }

@@ -1,0 +1,7 @@
+# Third-party notices
+
+[DeepWiki-Open](https://github.com/AsyncFuncAI/deepwiki-open) by AsyncFuncAI is a design reference for repository pages, contextual questions and source references. The [upstream license](https://github.com/AsyncFuncAI/deepwiki-open/blob/main/LICENSE) is MIT. The project overview and [prompt implementation](https://github.com/AsyncFuncAI/deepwiki-open/blob/main/api/prompts.py) were inspected. Direct retrieval of the RAG and ingestion modules was unavailable. No upstream implementation, prompts, images or branding were copied.
+
+CodeAtlas uses yauzl (MIT) for lazy ZIP access. Express, React, Vite, Babel, Mongoose, the Google Gen AI SDK and other dependencies are installed separately. See both package-lock.json files for resolved packages and their installed license files for terms. Playwright Core and mongodb-memory-server are development tools.
+
+Documentation examples show the public [expressjs/cors](https://github.com/expressjs/cors) project at revision 5317ebe670db2aaebc1d496eb5d33493deefb3ed. No repository archive is included.

@@ -1,0 +1,9 @@
+.network,.chat {border-block:1px solid #354254;padding:1rem 0;overflow-wrap:anywhere}
+.network select,.network input,.chat textarea,.chat select {max-width:100%;min-width:0;background:#111923;color:#edf3fc;border:1px solid #455365;padding:.5rem;border-radius:5px}
+.pan,.step pre,.chat pre {overflow:auto;max-height:22rem}
+.neighbors {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:.6em;border-top:1px solid #303c4c;padding:.65em 0}
+.neighbors strong,.step:focus-within>details {color:#86ddd1}
+.network .external {color:#efc378}
+.network .unresolved {color:#ffa5ad}
+.source-hit {background:#494025;color:#ffefba}
+.step pre {white-space:pre;max-width:min(55vw,38rem)}

@@ -1,0 +1,55 @@
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+
+.env.*
+!.env.example
+screenshots/
+
+*.zip
+coverage/
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Screenshots
+screenshots/
+screenshot/
+
+# Markdown documentation except README
+*.md
+!README.md
+
+# ZIP archives
+*.zip
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+coverage/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+**/.env
+**/.env.*
+

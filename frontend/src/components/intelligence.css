@@ -1,0 +1,52 @@
+.repo-tabs {display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:18px 0;gap:16px}
+.repo-tabs button {font-size:14px;color:#aab8c9;padding:9px 0;border-bottom:2px solid transparent}
+.repo-tabs button[aria-pressed=true] {border-color:#79aff0;color:white}
+.split {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:24px 0}
+.facts {font-size:14px;margin-top:12px}
+.finding {display:grid;grid-template-columns: minmax(110px,30%) 1fr;gap:14px;border-top:1px solid var(--line);padding:12px 0;font-size:14px;line-height:1.55}
+.finding em {color:#edc583}
+.citation {font:13px/1.7 ui-monospace,Consolas,monospace;text-align:left;margin-right:10px;overflow-wrap:anywhere}
+.split details {font-size:14px;border-top:1px solid var(--line);padding:8px 0}
+.split summary {cursor:pointer}
+.explain {border-top:1px solid var(--line);margin:22px 0;padding-top:18px}
+.explain p {margin:6px 0}
+.repos :is(.split,.finding,.explain) {overflow-wrap:anywhere}
+@media(max-width:750px) {
+ .split,.finding {grid-template-columns:minmax(0,1fr)}
+ .finding {gap:4px}
+ .repo-tabs {gap:12px}
+ .repo-tabs button {font-size:13px}
+}
+
+.architecture h2 {margin-top:24px}
+.component {border-top:1px solid var(--line);padding:11px 0;font-size:14px}
+.repos summary {cursor:pointer}
+.relations,.flow {overflow:auto;border:1px solid var(--line);background:#0c1118;margin:15px 0;font-size:14px}
+.relation {display:grid;grid-template-columns:minmax(150px,1fr) 100px minmax(150px,1fr) minmax(110px,.6fr);align-items:center;gap:16px;min-width:600px;padding:14px}
+.relation + .relation {border-top:1px solid var(--line)}
+.relation > div,.step details {padding:10px;background:#161e29;border:1px solid #354458;border-radius:5px;text-align:center;overflow-wrap:anywhere}
+.relation > span,.branches p {text-align:center;color:#98cbbf;font-size:12px}
+.relation summary {color:#aac4e6;font-size:12px}
+.step {display:grid;justify-items:center;min-width:max-content}
+.step details {width:230px;text-align:left}
+.step details[open] {border-color:#508376}
+.flow {padding:18px;max-height:64vh}
+.branches {display:flex;gap:18px}
+.branches p {padding:6px}
+.repos select {max-width:100%;padding:8px;background:#161e29;color:white;border:1px solid var(--line);margin-bottom:10px}
+@media(max-width:750px) {
+ .relation {min-width:0;grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr);gap:8px;padding:10px}
+ .relation > div {padding:7px}
+ .relation details {grid-column:1/-1}
+ .relation .citation {font-size:12px;margin-right:0}
+ .flow {padding:8px}
+ .step details {width:min(37vw,210px);font-size:13px;padding:8px}
+ .branches {gap:8px}
+ .flow .citation {font-size:12px;margin:0}
+}
+
+.file-evidence {margin:20px 0;font-size:14px;overflow-wrap:anywhere}
+.file-evidence details {border-top:1px solid var(--line);padding:10px 0}
+.file-evidence summary {margin-bottom:5px}
+.repos :is(button,summary,select):focus-visible {outline:2px solid #91bffc;outline-offset:3px}
+.repos code {overflow-wrap:anywhere}

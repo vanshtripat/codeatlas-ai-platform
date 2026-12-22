@@ -1,0 +1,37 @@
+// Independent labels fixed before ranking changes. Paths denote intended support, even when filtered.
+module.exports=[
+['expressjs/express','43fca52d28a422c8be48fd489cbd4f2d6152bab6',
+'Readme.md package.json index.js lib/application.js lib/request.js lib/response.js lib/express.js lib/utils.js examples/auth/index.js examples/route-separation/index.js',[
+['Where is the default configuration initialized?','lib/application.js'],
+['What handles the GET /posts route?','examples/route-separation/index.js'],
+['Where does POST /login authenticate users?','examples/auth/index.js'],
+['Find the GET /restricted handler','examples/auth/index.js'],
+['How does res.json send a response?','lib/response.js'],
+['Where does req.acceptsLanguages live?','lib/request.js'],
+['Which module sets the status code?','lib/response.js'],
+['Where are dependencies declared?','package.json'],
+['Explain the entry point index.js','index.js'],
+['How are template engines registered?','lib/application.js'],
+['Where is the query parser used for requests?','lib/request.js'],
+['Where is lib/utils.js?', 'lib/utils.js'],
+['Where is Kafka configured?',null],['Does the app support WebAuthn?',null],
+['Where are GraphQL resolvers registered?',null],['How are Stripe payments processed?',null],
+['Where is the Terraform configuration?',null]]],
+['auth0/node-jsonwebtoken','b924272f29192e12926b5414546f7c5bfcc9579d',
+'README.md package.json index.js sign.js verify.js decode.js lib/timespan.js lib/validateAsymmetricKey.js lib/TokenExpiredError.js lib/JsonWebTokenError.js lib/NotBeforeError.js',[
+['Which function validates the payload before signing?','sign.js'],
+['Where are audience values compared?','verify.js'],
+['Find validateOptions','sign.js'],
+['Where is the decode function implemented?','decode.js'],
+['Which module checks asymmetric keys?','lib/validateAsymmetricKey.js'],
+['Explain lib/timespan.js','lib/timespan.js'],
+['Where is the TokenExpiredError class defined?','lib/TokenExpiredError.js'],
+['Which module exports the public API?','index.js'],
+['Where is an invalid signature rejected?','verify.js'],
+['How is expiresIn processed when signing?','sign.js'],
+['Where is NotBeforeError defined?','lib/NotBeforeError.js'],
+['Where is package.json?', 'package.json'],
+['Where is the Redis session cache?',null],['How does LDAP authentication work?',null],
+['Where are passwords salted using bcrypt?',null],['Where are refresh tokens persisted in MySQL?',null],
+['How is OpenTelemetry tracing initialized?',null]]]
+];
